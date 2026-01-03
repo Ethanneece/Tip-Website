@@ -1,0 +1,8 @@
+application:
+  name: "tip-website"
+  pods:
+    - name: "web"
+      image: "registry.nexlayer.io/nexlayer-mcp/ethan-neece/tip-website:20260102-163533"
+      path: "/"
+      servicePorts: [80]
+
