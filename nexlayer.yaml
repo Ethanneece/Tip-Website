@@ -2,7 +2,7 @@ application:
   name: "tip-website"
   pods:
     - name: "web"
-      image: "registry.nexlayer.io/nexlayer-mcp/ethan-neece/tip-website:20260102-163533"
+      image: "registry.nexlayer.io/nexlayer-mcp/74ffabe7-c47c-434d-bcda-8ab3b366298a/tip-website-d8dc40ee-tip-website-d8dc40ee:98711561-1767402348"
       path: "/"
       servicePorts: [80]
 
